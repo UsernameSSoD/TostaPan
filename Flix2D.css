@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background: #000;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #0A0A0A;
+    border-bottom: 1px solid #111;
+}
+
+.logo {
+    font-size: 24px;
+    color: #E50914;
+    letter-spacing: 2px;
+}
+
+nav a {
+    margin-left: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.2s;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    background: #000;
+    border-top: 1px solid #111;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #E50914;
+}
+.movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.movie h3 {
+    display: block;
+    color: white;
+    margin-left: 4cm;
+}
+
+.movie img {
+    width: 100%;
+    border-radius: 5px;
+    margin-left: 3cm;
+    margin-top: 1cm;
+}
+
+.movie:hover {
+    transform: scale(0.95);
+}
